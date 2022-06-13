@@ -36,7 +36,8 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
  },
  "properties": {
    "name": "Madrid",
-   "city_ine": [28079,28002]
+   "city_ine": [28079,28002],
+   "excluded": false
  }
 }
 ```
@@ -46,6 +47,7 @@ Atributo|Descripción
 Type|Tipo de geometría
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
 city_ine|Array con los códigos INE de los municipios que gestiona
+excluded|Indica si la geometría está exlcluida de la ZBE, al estar dentro de ella pero permitirse el tráfico
 
 
 
@@ -126,3 +128,216 @@ En el caso de obtener un *error 3 - Missing required property* la respuesta obte
   | Code | Message        |
   | ---- | -------------- |
   | 13   | Internal error |
+
+## Métodos
+
+Los métodos de acceso al API REST de la aplicación son los siguienes:
+
+### Creación o actualización de los atributos de una ZBE
+
+Tanto para la creación como para la actualización de los atributos de una ZBE. Si la ZBE es nueva, se creará, y su ya existe, se actualizarán sus valores.
+
+Información sobre el ***endpoint***:
+
+- Method: POST
+
+- URL: {baseUrl}/v1/zbeattr
+
+- Body:
+  
+```json
+{
+ "type": "Feature",
+ "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+       [ [100.0, 0.0], [101.0, 0.0], [101.0, 1.0],
+       [100.0, 1.0], [100.0, 0.0] ]
+       ]
+ },
+ "properties": {
+   "name": "Madrid",
+   "city_ine": [28079,28002],
+   "excluded": false
+ }
+}
+```
+Atributo| Descripción
+--|--
+name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
+city_ine|Array con los códigos INE de los municipios que gestiona
+afected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
+access_conditions|Condiciones de acceso a la ZBE
+information_url|URL donde se describe información de la ZBE
+timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
+start_time|Fecha prevista de entrada en vigor
+
+### Borrado de los atributos de una ZBE
+
+Borra los atributos de una ZBE. Solo el creador puede eliminarlos.
+
+Información sobre el ***endpoint***:
+
+- Method: DEL
+
+- URL: {baseUrl}/v1/zbeattr
+
+- Body:
+  
+```json
+{
+ "type": "Feature",
+ "geometry": {
+   "type": "Polygon",
+   "coordinates": [
+       [ [100.0, 0.0], [101.0, 0.0], [101.0, 1.0],
+       [100.0, 1.0], [100.0, 0.0] ]
+       ]
+ },
+ "properties": {
+   "name": "Madrid",
+   "city_ine": [28079,28002],
+   "excluded": false
+ }
+}
+```
+
+### Listar las ZBE disponibles
+
+Lista las ZBEs disponibles en el sistema.
+
+Información sobre el ***endpoint***:
+
+- Method: GET
+
+- URL: {baseUrl}/v1/listzbe
+
+- Body:
+  
+```json
+{
+ "ts": "2022-06-10T13:15:05Z",
+ "zbes": [
+        {
+        "name": "Madrid",
+        "city_ine": [28079,28002],
+        "excluded": false
+        },
+        {
+        "name": "Barcelona",
+        "city_ine": [08001,08002],
+        "excluded": false
+        }
+ ]
+}
+```
+Atributo| Descripción
+--|--
+ts|Instante UTC de la generación del listado
+zbes|Array con los atributos de las ZBE disponibles
+
+### Obtener atributos de una ZBE
+
+Devuelve los atributos de la ZBE solicitada.
+
+Información sobre el ***endpoint***:
+
+- Method: POST
+
+- URL: {baseUrl}/v1/zbeattr
+
+- Body:
+  
+```json
+{
+"name": "Madrid",
+"city_ine": [28079,28002]
+}
+```
+Atributo| Descripción
+--|--
+name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
+city_ine|Array con los códigos INE de los municipios que gestiona
+
+### Creación o actualización de información de restricción de una ZBE
+
+Tanto para la creación como para la actualización de la información de restrición de una ZBE. Si con nuevos, se creará, y su ya existe, se actualizarán sus valores.
+
+Información sobre el ***endpoint***:
+
+- Method: POST
+
+- URL: {baseUrl}/v1/zberestric
+
+- Body:
+  
+```json
+{
+   "name": "Madrid",
+   "city_ine": [28079,28002],
+   "affected_labels": [1,4,2],
+   "access_conditions": "Condiciones ejemplo",
+   "information_url": "https://www.ayto.es/infoxxxxx",
+   "timetable":[[“L”,"08:00:00", "16:00:00"], [“F”,"18:00:00", "20:00:00"]],
+   "start_time": "2021-10-17T20:58:38Z"
+}
+```
+Atributo| Descripción
+--|--
+name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
+city_ine|Array con los códigos INE de los municipios que gestiona
+afected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
+access_conditions|Condiciones de acceso a la ZBE
+information_url|URL donde se describe información de la ZBE
+timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
+start_time|Fecha prevista de entrada en vigor
+
+### Obtención de información de restricción de una ZBE
+
+Devuelve la última información de restricción de una ZBE.
+
+Información sobre el ***endpoint***:
+
+- Method: POST
+
+- URL: {baseUrl}/v1/getzberestric
+
+- Body:
+
+```json
+{
+"name": "Madrid",
+"city_ine": [28079,28002]
+}
+```
+Atributo| Descripción
+--|--
+name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
+city_ine|Array con los códigos INE de los municipios que gestiona
+
+Se devuelven todas las restricciones para esa ZBE
+
+- Body:
+  
+```json
+{
+    "name": "Madrid",
+    "city_ine": [28079,28002],
+    "restrictions": [
+                {
+                "affected_labels": [1,4,2],
+                "access_conditions": "Condiciones ejemplo",
+                "information_url": "https://www.ayto.es/infoxxxxx",
+                "timetable":[[“L”,"08:00:00", "16:00:00"], [“F”,"18:00:00", "20:00:00"]],
+                "start_time": "2021-10-17T20:58:38Z"
+                },
+                {"affected_labels": [3,5],
+                "access_conditions": "Condiciones ejemplo",
+                "information_url": "https://www.ayto.es/infoxxxxx",
+                "timetable":[[“L”,"08:00:00", "23:59:59"], [“F”,"18:00:00", "20:00:00"]],
+                "start_time": "2021-10-17T20:58:38Z"
+                }
+
+            ]
+}
+```
