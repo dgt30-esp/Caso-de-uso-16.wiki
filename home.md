@@ -67,7 +67,7 @@ Atributo| Descripción
 --|--
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
 city_ine|Array con los códigos INE de los municipios que gestiona
-afected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
+affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
 information_url|URL donde se describe información de la ZBE
 timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
@@ -166,7 +166,7 @@ Atributo| Descripción
 --|--
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
 city_ine|Array con los códigos INE de los municipios que gestiona
-afected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
+affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
 information_url|URL donde se describe información de la ZBE
 timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
@@ -286,7 +286,7 @@ Atributo| Descripción
 --|--
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
 city_ine|Array con los códigos INE de los municipios que gestiona
-afected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
+affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
 information_url|URL donde se describe información de la ZBE
 timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
