@@ -242,22 +242,12 @@ Devuelve los atributos de la ZBE solicitada.
 
 Información sobre el ***endpoint***:
 
-- Method: POST
+- Method: GET
 
-- URL: {baseUrl}/v1/zbeattr
+- URL: {baseUrl}/v1/zbeattr/{ine_cod}
 
 - Body:
-  
-```json
-{
-"name": "Madrid",
-"city_ine": [28079,28002]
-}
-```
-Atributo| Descripción
---|--
-name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
-city_ine|Array con los códigos INE de los municipios que gestiona
+
 
 ### Creación o actualización de información de restricción de una ZBE
 
@@ -298,22 +288,12 @@ Devuelve la última información de restricción de una ZBE.
 
 Información sobre el ***endpoint***:
 
-- Method: POST
+- Method: GET
 
-- URL: {baseUrl}/v1/getzberestric
+- URL: {baseUrl}/v1/getzberestric/{ine_cod}
 
 - Body:
 
-```json
-{
-"name": "Madrid",
-"city_ine": [28079,28002]
-}
-```
-Atributo| Descripción
---|--
-name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
-city_ine|Array con los códigos INE de los municipios que gestiona
 
 Se devuelven todas las restricciones para esa ZBE
 
