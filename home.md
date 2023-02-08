@@ -321,3 +321,46 @@ Se devuelven todas las restricciones para esa ZBE
             ]
 }
 ```
+
+## Tablas auxiliares
+
+Para la decodificación de la información de los diferentes mensajes es necesario disponer de unas tablas auxiliares con la misma.
+
+### Información sobre etiquetas
+
+Devuelve la última información de las etiquetas que podrán ser afectadas.
+
+Información sobre el ***endpoint***:
+
+- Method: GET
+
+- URL: {baseUrl}/v1/taux_labels
+
+- Body:
+
+
+Se devuelven todas las etiquetas con su identificador asociado
+
+- Body:
+  
+```json
+[
+    {
+        "id": 1,
+        "label": "0"
+    },
+    {
+        "id": 2,
+        "label": "ECO"
+    },
+    {
+        "id": 3,
+        "label": "C"
+    },
+    {
+        "id": 4,
+        "label": "B"
+    }
+]
+```
+
