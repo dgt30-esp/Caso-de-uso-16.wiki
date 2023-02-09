@@ -347,20 +347,50 @@ Se devuelven todas las etiquetas con su identificador asociado
 [
     {
         "id": 1,
-        "label": "0"
+        "descrip": "0"
     },
     {
         "id": 2,
-        "label": "ECO"
+        "descrip": "ECO"
     },
     {
         "id": 3,
-        "label": "C"
+        "descrip": "C"
     },
     {
         "id": 4,
-        "label": "B"
+        "descrip": "B"
     }
 ]
 ```
 
+### Correspondencia de los códigos INE con los Municipios
+
+Devuelve la última el código INE asociado a cada Municipio.
+
+Información sobre el ***endpoint***:
+
+- Method: GET
+
+- URL: {baseUrl}/v1/taux_ine
+
+- Body:
+
+
+Se devuelven todas las etiquetas con su identificador asociado.
+
+- Body:
+  
+```json
+[
+    {
+        "id": 32003,
+        "descrip": "A Arnoia"
+    },
+    {
+        "id": 15007,
+        "descrip": "A Baña"
+    }
+
+]
+```
