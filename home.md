@@ -274,7 +274,7 @@ Información sobre el ***endpoint***:
 ```
 Atributo| Descripción
 --|--
-name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
+name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX. El nombre debe ser el mismo que el descrito en la información de la ZBE
 city_ine|Array con los códigos INE de los municipios que gestiona
 affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
@@ -402,7 +402,7 @@ Toda la información ha sido generada en este formato para facilitar la integrac
 
 - Method: GET
 
-- URL: {baseUrl}/v1/parking/datex/dynamic/{cityIne}
+- URL: URL: {baseUrl}/v1/datex/getzberestric/{ine_cod}
 
 - Respuesta:
 
