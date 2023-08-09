@@ -395,7 +395,7 @@ Se devuelven todas las etiquetas con su identificador asociado.
 ]
 ```
 
-#### Obtención de información en formato Datex II v.3.4
+## Obtención de información en formato Datex II v.3.4
 
 Toda la información ha sido generada en este formato para facilitar la integración del cliente
 
