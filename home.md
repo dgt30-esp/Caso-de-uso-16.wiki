@@ -279,7 +279,7 @@ city_ine|Array con los códigos INE de los municipios que gestiona
 affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
 information_url|URL donde se describe información de la ZBE
-timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
+timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”. Debe estar construido como un Array de Arrays
 start_time|Fecha prevista de entrada en vigor
 
 ### Obtención de información de restricción de una ZBE
