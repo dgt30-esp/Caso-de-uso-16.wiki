@@ -402,7 +402,7 @@ Toda la información ha sido generada en este formato para facilitar la integrac
 
 - Method: GET
 
-- URL: URL: {baseUrl}/v1/datex/getzberestric/{ine_cod}
+- URL: URL: {baseUrl}/v1/zbedatex/{ine_cod}
 
 - Respuesta:
 
