@@ -324,7 +324,7 @@ Información sobre el ***endpoint***:
 ```
 Atributo| Descripción
 --|--
-name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX. El nombre debe ser el mismo que el descrito en la información de la ZBE
+name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX. El nombre debe ser el mismo que el descrito en la información de la ZBE al ser creado a través del endpoint "{baseUrl}/v1/zbeattr" .
 city_ine|Array con los códigos INE de los municipios que gestiona
 affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
