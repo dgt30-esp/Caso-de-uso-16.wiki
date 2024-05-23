@@ -19,7 +19,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Los detalles generales para realizar una petición:
 
-> [General Autenticación · (https://github.com/dgt30-esp/General/wiki)
+> [General · (cmobility30.es)](https://github.com/dgt30-esp/General/wiki)
 
 
 ### Información relativa a los atributos de la ZBE
