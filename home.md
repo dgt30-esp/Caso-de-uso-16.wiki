@@ -96,9 +96,10 @@ Atributo|Descripción
 --|--
 Type|Tipo de geometría
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
-city_ine|Array con los códigos INE de los municipios que gestiona
+city_ine|Array con los códigos INE de los municipios que gestiona *
 excluded|Indica si la geometría está exlcluida de la ZBE, al estar dentro de ella pero permitirse el tráfico
 
+\* **Nota: El array city_ine debe contener solo un único código INE.**
 
 
 ### Información relativa a la información sobre la restricción 
@@ -116,13 +117,14 @@ excluded|Indica si la geometría está exlcluida de la ZBE, al estar dentro de e
 Atributo| Descripción
 --|--
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
-city_ine|Array con los códigos INE de los municipios que gestiona
+city_ine|Array con los códigos INE de los municipios que gestiona *
 affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
 information_url|URL donde se describe información de la ZBE
 timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
 start_time|Fecha prevista de entrada en vigor
 
+\* **Nota: El array city_ine debe contener solo un único código INE.**
 
 ## Errores
 
@@ -215,12 +217,14 @@ Información sobre el ***endpoint***:
 Atributo| Descripción
 --|--
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX
-city_ine|Array con los códigos INE de los municipios que gestiona
+city_ine|Array con los códigos INE de los municipios que gestiona *
 affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
 information_url|URL donde se describe información de la ZBE
 timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”
 start_time|Fecha prevista de entrada en vigor
+
+\* **Nota: El array city_ine debe contener solo un único código INE.**
 
 ### Borrado de los atributos de una ZBE
 
@@ -325,12 +329,14 @@ Información sobre el ***endpoint***:
 Atributo| Descripción
 --|--
 name|Nombre de la entidad que gestiona la ZBE. Puede ser un Ayuntamiento o entidad, como el Área Metropolitana de XXXXXX. El nombre debe ser el mismo que el descrito en la información de la ZBE al ser creado a través del endpoint "{baseUrl}/v1/zbeattr" .
-city_ine|Array con los códigos INE de los municipios que gestiona
+city_ine|Array con los códigos INE de los municipios que gestiona *
 affected_labels|Tipo de vehiculos etiquetas medioambientales afectadas
 access_conditions|Condiciones de acceso a la ZBE
 information_url|URL donde se describe información de la ZBE
 timetable|Horario de aplicación de la ZBE. Este puede ser diferente para Laborables “L”, o Festivos “F”. Debe estar construido como un Array de Arrays
 start_time|Fecha prevista de entrada en vigor
+
+\* **Nota: El array city_ine debe contener solo un único código INE.**
 
 ### Obtención de información de restricción de una ZBE
 
