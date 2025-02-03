@@ -440,6 +440,10 @@ Se devuelven todas las etiquetas con su identificador asociado
     {
         "id": 4,
         "descrip": "B"
+    },
+    {
+        "id": 5,
+        "descrip": "Sin distintivo"
     }
 ]
 ```
